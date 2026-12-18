@@ -1,8 +1,8 @@
 # PHÂN TÍCH VÀ THIẾT KẾ – MINI PROJECT VOLTGO STATION
 
-- Họ tên: Trần Văn Thắng
-- Lớp: (Điền tên lớp của bạn)
-- Link repository: (Điền đường dẫn kho GitHub của bạn sau khi đẩy bài)
+- Họ tên: Trần Nhật Long
+- Lớp: CNTT3
+- Link repository: (https://github.com/ipdragon1537/CNTT3_IT301_MiniProject01.git)
 - Máy đo (CPU, hệ điều hành) và phiên bản Python: AMD64 Family 25 Model 68 Stepping 1, Windows 11, Python 3.14.5
 
 ## 1. Lựa chọn cấu trúc dữ liệu
